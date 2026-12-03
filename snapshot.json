@@ -1,8 +1,8 @@
 {
   "version": "1",
-  "dataAsOf": "2026-11-25",
-  "updatedAt": "2026-11-25T13:47:14.798Z",
-  "exportedAt": "2026-11-25T13:52:52.591Z",
+  "dataAsOf": "2026-12-03",
+  "updatedAt": "2026-12-03T03:21:41.483Z",
+  "exportedAt": "2026-12-03T03:27:19.569Z",
   "districtCode": "WA-03",
   "data": {
     "DISTRICT": {
@@ -74,7 +74,7 @@
         "sourceType": "official-state",
         "hierarchyLevel": 1,
         "dateAccessed": "2026-06-11",
-        "lastVerified": "2026-11-25",
+        "lastVerified": "2026-12-03",
         "confidence": "high"
       },
       "src-wa-voter-registration": {
@@ -111,7 +111,7 @@
         "sourceType": "statutory",
         "hierarchyLevel": 3,
         "dateAccessed": "2026-06-11",
-        "lastVerified": "2026-09-16",
+        "lastVerified": "2026-12-03",
         "confidence": "high",
         "notes": "Governing statute for all Washington election administration, including RCW 29A.60.050 (ballot receipt/postmark grace period at issue in Watson v. RNC)."
       },
@@ -161,7 +161,7 @@
         "sourceType": "secondary",
         "hierarchyLevel": 4,
         "dateAccessed": "2026-06-11",
-        "lastVerified": "2026-11-25",
+        "lastVerified": "2026-12-03",
         "confidence": "high"
       },
       "src-the-columbian": {
@@ -1842,17 +1842,17 @@
       }
     ],
     "LAST_REFRESH": {
-      "id": "run-2026-11-25-wa03-auto",
-      "startedAt": "2026-11-25T13:47:10.977Z",
-      "completedAt": "2026-11-25T13:47:14.798Z",
+      "id": "run-2026-12-03-wa03-auto",
+      "startedAt": "2026-12-03T03:21:37.555Z",
+      "completedAt": "2026-12-03T03:21:41.483Z",
       "triggerType": "scheduled",
-      "sourcesChecked": 21,
+      "sourcesChecked": 20,
       "updatesCreated": 0,
       "conflictsCreated": 0,
       "errors": [],
-      "summary": "Automated refresh completed 2026-11-25 for WA-03. Sources checked: 21. LLM verifications: 17. 2 lastVerified bumps on unchanged sources."
+      "summary": "Automated refresh completed 2026-12-03 for WA-03. Sources checked: 20. LLM verifications: 11. 3 lastVerified bumps on unchanged sources."
     },
-    "NEXT_REFRESH_AT": "2026-12-02T13:47:14.798Z",
+    "NEXT_REFRESH_AT": "2026-12-10T03:21:41.483Z",
     "WEEKLY_REPORT": {
       "id": "wr-wa03-2026-w24",
       "periodStart": "2026-06-08",
